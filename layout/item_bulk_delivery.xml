@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" app:cardCornerRadius="16dp" app:cardElevation="0dp" app:cardBackgroundColor="#FFFFFF" app:strokeWidth="1dp" app:strokeColor="#DCE3E0">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="12dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+      <TextView android:id="@+id/bulkCardTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="#008577" android:text="" android:layout_weight="1" android:textStyle="bold"/>
+      <TextView android:id="@+id/bulkStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="8dp" android:paddingVertical="4dp" android:textSize="11sp" android:textColor="#374151"/>
+    </LinearLayout>
+    <TextView android:id="@+id/bulkName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="#172522" android:text="" android:textStyle="bold" android:paddingTop="8dp"/>
+    <TextView android:id="@+id/bulkAddress" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#172522" android:text="" android:paddingTop="6dp"/>
+    <TextView android:id="@+id/bulkPayment" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:textColor="#172522" android:text="" android:paddingTop="6dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+      <TextView android:id="@+id/bulkOrder" android:layout_width="0dp" android:layout_height="wrap_content" android:textSize="12sp" android:textColor="#172522" android:text="" android:layout_weight="1"/>
+      <ImageView android:id="@+id/bulkCall" android:layout_width="44dp" android:layout_height="44dp" android:padding="11dp" android:src="@drawable/baseline_local_phone_1" android:contentDescription="Call" app:tint="#008577" android:background="?attr/selectableItemBackgroundBorderless"/>
+      <ImageView android:id="@+id/bulkWhatsapp" android:layout_width="44dp" android:layout_height="44dp" android:padding="11dp" android:src="@drawable/ic_whatsapp" android:contentDescription="WhatsApp" app:tint="#008577" android:background="?attr/selectableItemBackgroundBorderless"/>
+      <ImageView android:id="@+id/bulkDirections" android:layout_width="44dp" android:layout_height="44dp" android:padding="11dp" android:src="@drawable/ic_direction" android:contentDescription="Directions" app:tint="#008577" android:background="?attr/selectableItemBackgroundBorderless"/>
+    </LinearLayout>
+    <TextView android:id="@+id/bulkContinue" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="10dp" android:gravity="center" android:text="Continue drop" android:textColor="#008577" android:textStyle="bold" android:visibility="gone" android:background="?attr/selectableItemBackground" android:focusable="true"/>
+  </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
